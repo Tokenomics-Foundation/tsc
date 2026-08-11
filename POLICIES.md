@@ -1,0 +1,1 @@
+The Tokenomics Foundation Technical Steering Committee follows all policies as defined by the [LF Projects, LLC Policies](https://lfprojects.org)
